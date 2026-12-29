@@ -203,3 +203,19 @@ footer a:hover{color:var(--gold);text-decoration:underline}
 .page-head{background:linear-gradient(120deg,#06231a,#0e5a3c)}
 footer{background:#06231a}
 .emblem{background:radial-gradient(circle at 35% 30%,#147a4d,#0b3d2e)}
+
+/* === PALETTE: Forest deep green-leaf, organic === */
+:root{--navy:#14532d;--navy2:#166534;--blue:#15803d;--saffron:#b45309;--saffron2:#d97706;--green:#16a34a;--bg:#eff6ec;--soft:#f2f8ee;--line:#c9dfc0;--gold:#fde68a;--radius:18px}
+body{font-family:"Segoe UI",system-ui,"Noto Sans Devanagari",Arial,sans-serif}
+.site-header{border-bottom:3px solid #65a30d;background:#fdfff9}
+.brand h1{color:#14532d}
+.emblem{background:radial-gradient(circle at 35% 30%,#22c55e,#14532d);border-color:#a3e635}
+.main-nav{background:#14532d}
+.nav-links a:hover,.nav-links a.active{border-bottom-color:#a3e635}
+.hero{background:radial-gradient(700px 320px at 85% -60px,rgba(163,230,53,.35),transparent 60%),radial-gradient(600px 300px at 0% 110%,rgba(217,119,6,.4),transparent 60%),linear-gradient(120deg,#052e16,#14532d 55%,#166534)}
+.notice-card .nc-head{background:#65a30d}
+.card,.quick a,.table-box,.notice-card{border-radius:18px}
+.btn{border-radius:99px}
+th{background:#166534}
+.stats{background:#14532d}
+footer{background:#052e16}
